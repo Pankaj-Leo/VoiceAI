@@ -6,6 +6,10 @@ SpeakSafe is a secure, modular voice authentication system that combines deepfak
 
 ---
 
+![](VoiceAI.png)
+
+----
+
 ## Features
 
 | Module | Technology | Performance |
@@ -66,6 +70,11 @@ Place trained models in `speaksafe-backend-files/models/`:
 
 ---
 
-## License
+**Pankaj Somkuwar** - AI Engineer / AI Product Manager / AI Solutions Architect
 
-MIT
+- LinkedIn: [Pankaj Somkuwar](https://www.linkedin.com/in/pankaj-somkuwar/)
+- GitHub: [@Pankaj-Leo](https://github.com/Pankaj-Leo)
+- Website: [Pankaj Somkuwar](https://www.pankajsomkuwarai.com)
+- Email: [pankaj.som1610@gmail.com](mailto:pankaj.som1610@gmail.com)
+
+
